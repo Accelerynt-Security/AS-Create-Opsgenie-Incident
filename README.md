@@ -63,9 +63,6 @@ Copy the "**API Key**" that is generated, as it will be stored in Azure Key Vaul
 
 #### Create an Azure Key Vault Secret
 
-> [!NOTE]
-> If you have already created the **opsgenie-api-key** secret, you may skip this step.
-
 Navigate to the Azure Key Vaults page: https://portal.azure.com/#view/HubsExtension/BrowseResource/resourceType/Microsoft.KeyVault%2Fvaults
 
 Navigate to an existing Key Vault or create a new one. From the Key Vault overview page, click the "**Secrets**" menu option, found under the "**Settings**" section. Click "**Generate/Import**".
